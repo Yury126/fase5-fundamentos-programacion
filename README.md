@@ -15,7 +15,7 @@ Programa en Python que evalúa el nivel de compromiso de las sesiones de cliente
 1. Asegúrate de tener **Python 3** instalado.
 2. Abre una terminal en la carpeta del proyecto y ejecuta:
    ```bash
-   python evaluador_sesiones.py```
-
-## Autor
-Yury Jazmin Pastrana Gonzalez — Estudiante de Ingeniería de Sistemas, UNAD.
+   python evaluador_sesiones.py
+20
+21   ## Autor
+      **Yury Jazmin Pastrana Gonzalez** — Estudiante de Ingeniería de Sistemas, UNAD.
